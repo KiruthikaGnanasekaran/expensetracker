@@ -1,0 +1,219 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Inter", sans-serif;
+}
+
+
+body {
+    background: #c8a7e5;
+    display: flex;
+    justify-content: center;
+    padding: 30px;
+}
+
+.container {
+    background: white;
+    width: 450px;
+    padding: 25px;
+    border-radius: 20px;
+    box-shadow: 0px 5px 25px rgba(0,0,0,0.1);
+}
+/* Toggle Switch */
+.toggle-container {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 15px;
+    font-size: 14px;
+    color: #333;
+}
+
+.switch {
+    position: relative;
+    width: 50px;
+    height: 25px;
+    display: inline-block;
+}
+
+.switch input {
+    display: none;
+}
+
+.slider {
+    position: absolute;
+    cursor: pointer;
+    inset: 0;
+    background: #ccc;
+    border-radius: 25px;
+    transition: .4s;
+}
+
+.slider::before {
+    content: "";
+    position: absolute;
+    left: 3px;
+    bottom: 3px;
+    width: 19px;
+    height: 19px;
+    background: #9e66d2;
+    border-radius: 50%;
+    transition: .4s;
+}
+
+input:checked + .slider {
+    background: #6a0dad;
+}
+
+input:checked + .slider::before {
+    transform: translateX(24px);
+}
+
+/* Dark Mode Styling */
+.dark {
+    background: #1e1e1e;
+    color: white;
+}
+
+.dark .container {
+    background: black;
+}
+
+.dark input,
+.dark select {
+    background: black;
+    color: white;
+    border: 1px solid #555;
+}
+
+.dark button {
+    background: #8654d1;
+}
+
+.dark .card {
+    background: #5a2ca0;
+}
+
+.dark .transaction {
+    background: #3b3b3b;
+    color: white;
+}
+.dark .toggle-container {
+    color: #fff;
+}
+
+#usernameInput {
+    width: 60%;
+    padding: 10px;
+    border-radius: 8px;
+    border: none;
+    margin-bottom: 10px;
+    font-size: 16px;
+}
+
+#saveNameBtn {
+    padding: 10px 15px;
+    margin-left: 10px;
+    border-radius: 8px;
+    border: none;
+    background-color: #a569ff;
+    color: white;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+.greet-text {
+    text-align: left;
+    width: 100%;
+    font-size: 24px;
+    font-weight: 600;
+    margin-bottom: 20px;
+}
+
+
+.heading {
+    text-align: center;
+    font-size: 26px;
+    margin-bottom: 20px;
+    color: #4B0082;
+    font-weight: 600;
+}
+
+.summary {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 25px;
+}
+
+.card {
+    background: #833ac5;
+    color: white;
+    width: 30%;
+    padding: 15px;
+    border-radius: 12px;
+    text-align: center;
+}
+
+.card h3 {
+    font-size: 16px;
+}
+
+.card p {
+    margin-top: 8px;
+    font-size: 22px;
+    font-weight: bold;
+}
+
+.input-section {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+input, select, button {
+    padding: 12px;
+    border-radius: 10px;
+    border: 1px solid #ddd;
+    font-size: 15px;
+}
+
+button {
+    background: #4B0082;
+    color: white;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #6a0dad;
+}
+
+.history-title {
+    margin-top: 25px;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+#transaction-list {
+    margin-top: 15px;
+    list-style: none;
+}
+
+.transaction {
+    display: flex;
+    justify-content: space-between;
+    background: #eee;
+    padding: 12px;
+    margin-bottom: 10px;
+    border-radius: 10px;
+}
+
+.income {
+    border-right: 6px solid green;
+}
+
+.expense {
+    border-right: 6px solid red;
+}
